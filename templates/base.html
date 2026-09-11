@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    </head>
+    <body>
+        <nav class="navbar navbar-light navbar-expand-lg" style="background-color: #161a17">
+            <div class="container">
+                <a class="dropbtn" href="{{ url_for('main') }}" style="color: white">Home</a>
+                <a class="dropbtn" href="{{ url_for('website_info') }}" style="color: white">website info</a>
+                <a class="dropbtn" href="{{ url_for('work_experience') }}" style="color: white">work experience</a>
+                <div class="dropdown">
+                    <button onclick="classesdropdown()" class="dropbtn">Schooling</button>
+                    <div class="dropdown-content" id="classes-dropdown">
+                        <a href="embedded">Embeded</a>
+                        <a href="fabrication">Fabrication</a>
+                        <a href="robotics">Robotics</a>
+                        <a href="electrical">Electrical</a>
+                    </div>
+                </div>
+                    <div>
+                        {% block content %} {% endblock %}
+                    </div>
+            </div>
+        </nav>
+    </body>
+</html>
+
+<script>
+    function classesdropdown(){
+        document.getElementById("classes-dropdown").classList.toggle("show");
+    }
+    window.onclick = function(event){
+        if (!event.target.matches('.dropbtn')){
+            var dropdowns = document.getElementsByClassName("dropdown-content");
+            var i;
+            for(i = 0; i <dropdowns.length; i++ ){
+                var dropdown= dropdowns[i];
+                if (dropdown.classList.contains('show')){
+                    dropdown.classList.remove('show');
+                }
+            }
+        }
+    }
+</script>

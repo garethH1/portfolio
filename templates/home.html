@@ -1,13 +1,19 @@
+{% extends "base.html" %}
+{%block content%}
 <html>
-    <nav class="navbar navbar-light navbar-expand-lg" style="background-color: #161a17">
-        <div class="container">
-            <a class="navbar-brand" href="{{ url_for('main') }}" style="color: white">Home</a>
-            <a class="navbar-brand" href="{{ url_for('website_info') }}" style="color: white">Project1</a>
-        </div>
-        <header>about me</header>
-        <p>home content</p>
-        <header>expierience</header>
-        <p>home content</p>
+    <head>
+        <link rel="stylesheet" href="{{url_for('static',filename='main.css')}}">
+    </head>
+    <body>
+            <header class="hstandard">about me</header>
+            <p class="standard">I am a student at wpi persuing a degree in electrical engineering and robotics engineering
+                I will graduate in May 2026
+            </p>
+            <header class="hstandard">expierience</header>
+            <p class="standard">home content</p>
 
-    </nav>
+
+        </nav>
+    </body>
 </html>
+{%endblock%}

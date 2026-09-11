@@ -8,29 +8,33 @@ def main():
     return render_template('home.html')
 
 @app.route("/website_info")
-def project1():
+def website_info():
     return render_template('website_info.html')
 
 
-@app.route("/heidelberg")
-def project1():
-    return render_template('heidelberg.html')
+@app.route("/work")
+def work_experience():
+    return render_template('work_experience.html')
 
-@app.route("/embedded_systems")
-def project1():
+@app.route("/classes/embedded_systems")
+def embedded():
     return render_template('classes/ece2049.html')
 
-@app.route("/fabrication")
-def project1():
+@app.route("/classes/fabrication")
+def fabricaton():
     return render_template('classes/fabrication.html')
 
-@app.route("/robotics")
-def project1():
-    return render_template('robotics.html')
+@app.route("/classes/robotics")
+def robotics():
+    return render_template('classes/robotics.html')
 
-@app.route("/softeng")
-def project1():
-    return render_template('softeng.html')
+@app.route("/classes/softeng")
+def softeng():
+    return render_template('classes/softeng.html')
+
+@app.route("/classes/electrical")
+def electrical():
+    return render_template('classes/electrical.html')
 
 
 if __name__ == "__main__":

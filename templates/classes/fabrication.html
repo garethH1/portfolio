@@ -1,9 +1,16 @@
+{% extends "base.html" %}
+{%block content%}
 <html>
-    <nav class="navbar navbar-light navbar-expand-lg" style="background-color: #161a17">
-        <div class="container">
-            <a class="navbar-brand" href="{{ url_for('main') }}" style="color: white">Home</a>
-            <a class="navbar-brand" href="{{ url_for('website_info') }}" style="color: white">Project1</a>
-        </div>
-        <p>This website is a flask app developed entirely by yours truly its just a simple flask app running off html and python</p>
-    </nav>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    </head>
+    <body>
+            <header>about me</header>
+            <p>home content</p>
+            <header>expierience</header>
+            <p>home content</p>
+
+        </nav>
+    </body>
 </html>
+{%endblock%}
